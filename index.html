@@ -1,0 +1,104 @@
+<!doctype html><html lang="ms"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Artz Shoot Planner</title><style>
+:root{color-scheme:only light;font:16px system-ui,sans-serif;color:#181b21;background:#eef0f3;--red:#a41e36;--muted:#535b68;--edge:#e2e5e9;--ok:#1d7a46;--warn:#9a5b00}*{box-sizing:border-box}body{margin:0}main{max-width:530px;min-height:100dvh;margin:auto;background:#f9fafb;padding:22px clamp(14px,5vw,26px) 32px;box-shadow:0 0 36px #23233115}header,.line,.actions,.tabs{display:flex;align-items:center;justify-content:space-between;gap:10px}.brand{font-weight:880;display:flex;gap:9px;align-items:center}.logo{background:var(--red);color:white;border-radius:8px;padding:5px 9px}.badge{border:1px solid var(--edge);border-radius:99px;padding:4px 8px;color:var(--muted);font-weight:650;font-size:.75rem}.hero{background:#211d2b;color:white;border-radius:19px;margin:18px 0 16px;padding:20px}.hero small{color:#ffc5ce;font-weight:800;letter-spacing:.1em}.hero h1{font-size:clamp(1.65rem,7vw,2.2rem);letter-spacing:-.055em;margin:6px 0 3px}.hero p{color:#ebe2ec}.hero p,.card p{margin:0;line-height:1.5}.tabs{background:#eef0f2;padding:4px;border-radius:12px;gap:4px}.tabs button{flex:1;border:0;border-radius:9px;background:transparent;color:var(--muted);padding:9px 4px;font-weight:720}.tabs button[aria-pressed=true]{background:white;color:var(--red);box-shadow:0 1px 5px #14141f17}button,input,textarea,a{font:inherit}button{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #c53351;outline-offset:3px}.section{margin:18px 0 10px;font-size:1.05rem}.card{background:white;border:1px solid var(--edge);border-radius:15px;padding:14px;margin-bottom:10px}.day{background:#fce9ed;color:#8b2236;min-width:55px;text-align:center;border-radius:10px;padding:5px 8px;line-height:1.1}.day b{display:block;font-size:1.36rem}.intro{display:flex;gap:11px;align-items:center;margin-bottom:9px}.intro>div:last-child{flex:1;min-width:0}.intro h3{margin:0 0 3px;font-size:1rem}.card p,.muted{color:var(--muted);font-size:.9rem}.actions{justify-content:start;flex-wrap:wrap;margin-top:11px}.btn{background:var(--red);color:white;border:1px solid var(--red);border-radius:10px;font-weight:750;padding:9px 12px;text-decoration:none;display:inline-block;text-align:center}.secondary{background:white;color:var(--red);border-color:var(--edge)}.danger{background:white;color:#8b1a1a;border-color:#e3b9b9}footer{color:var(--muted);font-size:.78rem;margin-top:14px}.calendar{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px;text-align:center}.calendar>*{padding:7px 0;font-size:.77rem}.calendar button{border:1px solid var(--edge);border-radius:7px;background:white;color:#181b21}.calendar button.event{color:white;background:var(--red);font-weight:800}.calendar button[aria-pressed=true]{outline:2px solid #181b21;outline-offset:1px}
+.pill{display:inline-block;border-radius:99px;padding:2px 9px;font-size:.74rem;font-weight:780;background:#fdeccf;color:var(--warn);white-space:nowrap}.pill.ok{background:#d9f2e3;color:var(--ok)}.pill.none{background:#fbe0e0;color:#8b1a1a}
+.money{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;margin-top:10px;text-align:center}.money div{background:#f4f5f7;border-radius:9px;padding:6px 2px}.money small{display:block;color:var(--muted);font-size:.68rem;font-weight:700}.money b{font-size:.86rem}.money .due b{color:#8b1a1a}.money .due.zero b{color:var(--ok)}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px}.stat{background:white;border:1px solid var(--edge);border-radius:13px;padding:11px}.stat small{display:block;color:var(--muted);font-size:.74rem;font-weight:700}.stat b{font-size:1.15rem}.stat.big{grid-column:1/-1;background:#211d2b;color:white;border:0}.stat.big small{color:#ffc5ce}.stat.big b{font-size:1.65rem;letter-spacing:-.03em}
+table{width:100%;border-collapse:collapse;font-size:.84rem}th,td{padding:7px 4px;text-align:right;border-bottom:1px solid var(--edge)}th:first-child,td:first-child{text-align:left}th{color:var(--muted);font-size:.72rem}tr.cur td{font-weight:800;color:var(--red)}tfoot td{font-weight:800;border-bottom:0}
+dialog{color-scheme:only light;background:#fff;color:#181b21;border:1px solid #d5dae1;border-radius:17px;width:min(460px,calc(100% - 24px));max-height:calc(100dvh - 24px);overflow:auto;padding:18px}dialog :is(h2,label,dd,strong){color:#181b21}dialog dt{color:#424a57}dialog input{color-scheme:only light;background:#f7f8fa;color:#181b21;border-color:#8993a2;min-height:42px}dialog input::placeholder{color:#535b68;opacity:1}dialog::backdrop{background:#16162680}dialog h2{margin:0}dl{margin:13px 0}dt{font-size:.8rem;font-weight:750;color:var(--muted);margin-top:9px}dd{margin:2px 0;overflow-wrap:anywhere}form{display:grid;gap:8px;margin-top:12px}label{display:grid;font-size:.83rem;font-weight:750;gap:4px}input{border-radius:8px;border:1px solid #c9ccd2;padding:7px;width:100%;min-width:0}.pair{display:grid;grid-template-columns:1fr 1fr;gap:7px}fieldset{border:1px solid var(--edge);border-radius:11px;padding:10px;margin:2px 0;display:grid;gap:8px}legend{font-weight:800;font-size:.85rem;color:var(--red);padding:0 5px}#calc{background:#f4f5f7;border-radius:10px;padding:10px;font-size:.88rem;line-height:1.6}#calc b{float:right}#err{color:#8b1a1a;font-weight:700;font-size:.85rem;margin:0}[hidden]{display:none!important}
+</style></head><body><main><header><div class="brand"><span class="logo">A</span> Artz Shoot Planner</div><span class="badge">Tracking peribadi</span></header>
+<section class="hero"><small>JADUAL &amp; JUALAN</small><h1 id="headline">Jadual Saya</h1><p id="summary"></p></section>
+<nav class="tabs" aria-label="Paparan"><button id="upcoming" aria-pressed="true">Akan datang</button><button id="month" aria-pressed="false">Kalendar</button><button id="report" aria-pressed="false">Laporan</button></nav>
+<div id="mbar" hidden><div class="line section"><strong id="monthTitle"></strong><div><button class="btn secondary" id="prev" aria-label="Bulan sebelum">‹</button> <button class="btn secondary" id="next" aria-label="Bulan seterusnya">›</button></div></div></div>
+<div id="cal" class="calendar" hidden></div>
+<div id="rep" hidden></div>
+<div class="line section"><strong id="listTitle">Shoot seterusnya</strong><button class="btn" id="new">+ Tambah shoot</button></div><section id="list" aria-label="Senarai shooting"></section>
+<div class="actions" id="tools" hidden><button class="btn secondary" id="csv">Muat turun CSV</button></div>
+<footer>Data disimpan dalam browser ini sahaja. Guna CSV untuk simpan salinan.</footer></main>
+<dialog id="detail" aria-labelledby="detailTitle"><div class="line"><h2 id="detailTitle">Detail shoot</h2><form method="dialog" style="margin:0"><button class="btn secondary">Tutup</button></form></div><dl id="fields"></dl><div id="links" class="actions"></div></dialog>
+<dialog id="entry" aria-labelledby="entryTitle"><h2 id="entryTitle">Tambah shoot</h2><form id="edit"><input type="hidden" name="id">
+<label>Nama klien<input name="name" required maxlength="90"></label><label>Majlis / Event<input name="event" required maxlength="90"></label><div class="pair"><label>Tarikh<input name="date" type="date" required></label><label>Masa shoot<input name="time" type="time"></label></div><label>Tempat / venue<input name="venue" required maxlength="90"></label><label>Alamat penuh<input name="address" required maxlength="200"></label><label>Lokasi / pautan pin peta<input name="pin" type="url" placeholder="https://…" maxlength="500"></label>
+<fieldset><legend>Bayaran (RM)</legend>
+<div class="pair"><label>Harga pakej<input name="price" type="number" min="0" step="0.01" inputmode="decimal" value="0"></label><label>Diskaun<input name="discount" type="number" min="0" step="0.01" inputmode="decimal" value="0"></label></div>
+<div class="pair"><label>Deposit<input name="deposit" type="number" min="0" step="0.01" inputmode="decimal" value="0"></label><label>Tarikh deposit<input name="depositDate" type="date"></label></div>
+<div class="pair"><label>Bayaran penuh (baki)<input name="full" type="number" min="0" step="0.01" inputmode="decimal" value="0"></label><label>Tarikh bayaran penuh<input name="fullDate" type="date"></label></div>
+<div id="calc" aria-live="polite"></div></fieldset>
+<p id="err" hidden></p>
+<div class="actions"><button type="button" class="btn secondary" id="cancel">Batal</button><button class="btn">Simpan</button></div></form></dialog>
+<script>
+const $=id=>document.getElementById(id),make=(tag,t,c)=>{const e=document.createElement(tag);if(t!==undefined)e.textContent=t;if(c)e.className=c;return e;};
+const iso=d=>[d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-');
+const from=s=>new Date(s+'T12:00:00');
+const format=(s,opt)=>new Intl.DateTimeFormat('ms-MY',opt).format(from(s));
+const rm=n=>'RM '+(+n||0).toLocaleString('en-MY',{minimumFractionDigits:2,maximumFractionDigits:2});
+const KEY='artz-shoots-v1';
+let events=[];try{events=JSON.parse(localStorage.getItem(KEY)||'[]');if(!Array.isArray(events))events=[];}catch{events=[];}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(events));}catch{}};
+const num=v=>Math.max(0,parseFloat(v)||0);
+function calc(e){const price=num(e.price),discount=Math.min(num(e.discount),price),total=price-discount,paid=num(e.deposit)+num(e.full),due=Math.max(0,total-paid);
+ const status=total>0&&due<=0.005?'Lunas':num(e.full)>0?'Separa bayar':num(e.deposit)>0?'Deposit dibayar':'Belum bayar';return{price,discount,total,paid,due,status};}
+const pill=s=>make('span',s,'pill'+(s==='Lunas'?' ok':s==='Belum bayar'?' none':''));
+let mode='upcoming',selected='',view=new Date();view.setDate(1);view.setHours(12);
+const sortE=(a,b)=>(a.date+(a.time||'')).localeCompare(b.date+(b.time||''));
+function hm(t){if(!t)return 'Belum ditetapkan';const [h,m]=t.split(':').map(Number);return (h%12||12)+':'+String(m).padStart(2,'0')+' '+(h<12?'PG':'PTG');}
+function maps(e){const q=encodeURIComponent(e.address);let url='https://www.google.com/maps/search/?api=1&query='+q;try{const p=new URL(e.pin);if(p.protocol==='https:'&&!p.username&&!p.password)url=p.href;}catch{}return url;}
+function link(label,url){const a=make('a',label,'btn secondary');a.href=url;a.target='_blank';a.rel='noopener noreferrer';return a;}
+function btn(label,cls,fn){const b=make('button',label,cls);b.type='button';b.onclick=fn;return b;}
+function detail(e){const c=calc(e),d=$('fields');d.replaceChildren();
+ const pay=(amt,date)=>rm(amt)+(num(amt)>0&&date?' · '+format(date,{day:'numeric',month:'short',year:'numeric'}):'');
+ for(const [k,v] of [['Nama klien',e.name],['Majlis / Event',e.event],['Tarikh & masa',format(e.date,{weekday:'long',day:'numeric',month:'long',year:'numeric'})+' · '+hm(e.time)],['Tempat / venue',e.venue],['Alamat penuh',e.address],['Harga pakej',rm(c.price)],['Diskaun','− '+rm(c.discount)],['Total',rm(c.total)],['Deposit',pay(e.deposit,e.depositDate)],['Bayaran penuh (baki)',pay(e.full,e.fullDate)],['Baki belum bayar',rm(c.due)],['Status',c.status]])d.append(make('dt',k),make('dd',v));
+ const L=$('links');L.replaceChildren(link('Google Maps / pin',maps(e)),link('Waze','https://waze.com/ul?q='+encodeURIComponent(e.address)+'&navigate=yes'));
+ if(c.due>0.005&&c.total>0)L.append(btn('Tandakan lunas','btn',()=>{e.full=+(num(e.full)+c.due).toFixed(2);e.fullDate=iso(new Date());save();render();detail(e);}));
+ L.append(btn('Edit','btn secondary',()=>{$('detail').close();openEntry(e);}),btn('Padam','btn danger',()=>{if(confirm('Padam shoot '+e.event+' · '+e.name+'?')){events=events.filter(x=>x!==e);save();$('detail').close();render();}}));
+ $('detail').showModal();}
+function card(e){const c=calc(e),a=make('article',undefined,'card'),g=make('div',undefined,'intro'),day=make('div',undefined,'day');day.append(make('b',from(e.date).getDate()),make('span',format(e.date,{month:'short'})));
+ const t=make('div');t.append(make('h3',e.event+' · '+e.name),make('p',format(e.date,{weekday:'short'})+' · '+hm(e.time)));g.append(day,t,pill(c.status));
+ const m=make('div',undefined,'money');for(const [l,v,cls] of [['Total',c.total],['Diterima',c.paid],['Baki',c.due,'due'+(c.due<=0.005?' zero':'')]]){const x=make('div',undefined,cls||'');x.append(make('small',l),make('b',rm(v)));m.append(x);}
+ const actions=make('div',undefined,'actions');actions.append(btn('Detail & bayaran','btn',()=>detail(e)),link('Buka peta',maps(e)));
+ a.append(g,make('strong',e.venue),make('p',e.address),m,actions);return a;}
+function sums(list){return list.reduce((s,e)=>{const c=calc(e);s.n++;s.gross+=c.price;s.disc+=c.discount;s.total+=c.total;s.paid+=c.paid;s.due+=c.due;return s;},{n:0,gross:0,disc:0,total:0,paid:0,due:0});}
+function stat(l,v,cls){const s=make('div',undefined,'stat'+(cls?' '+cls:''));s.append(make('small',l),make('b',v));return s;}
+function report(ym,monthList){const s=sums(monthList),box=$('rep');box.replaceChildren();
+ const st=make('div',undefined,'stats');st.append(stat('Jumlah jualan (selepas diskaun)',rm(s.total),'big'),stat('Booking',String(s.n)),stat('Diskaun',rm(s.disc)),stat('Diterima',rm(s.paid)),stat('Baki belum terima',rm(s.due)));box.append(st);
+ const yr=ym.slice(0,4),tb=make('table'),th=make('thead'),hr=make('tr');['Bulan','Booking','Jualan'].forEach(h=>hr.append(make('th',h)));th.append(hr);tb.append(th);const bd=make('tbody');let ys={n:0,total:0};
+ for(let m=1;m<=12;m++){const key=yr+'-'+String(m).padStart(2,'0'),ms=sums(events.filter(e=>e.date.startsWith(key)));ys.n+=ms.n;ys.total+=ms.total;const r=make('tr');if(key===ym)r.className='cur';r.append(make('td',new Intl.DateTimeFormat('ms-MY',{month:'long'}).format(from(key+'-01'))),make('td',ms.n),make('td',rm(ms.total)));bd.append(r);}
+ const ft=make('tfoot'),fr=make('tr');fr.append(make('td','Tahun '+yr),make('td',ys.n),make('td',rm(ys.total)));ft.append(fr);tb.append(bd,ft);
+ const c=make('div',undefined,'card');c.append(tb);box.append(c);}
+function render(){
+ const today=iso(new Date()),up=events.filter(e=>e.date>=today).sort(sortE),dueAll=sums(events).due;
+ $('summary').textContent=up.length+' shoot akan datang · Baki belum terima '+rm(dueAll);
+ for(const m of ['upcoming','month','report'])$(m).setAttribute('aria-pressed',String(mode===m));
+ $('cal').hidden=mode!=='month';$('rep').hidden=mode!=='report';$('mbar').hidden=mode==='upcoming';$('tools').hidden=mode!=='report';
+ let shown=up;const ym=iso(view).slice(0,7);
+ if(mode!=='upcoming')$('monthTitle').textContent=new Intl.DateTimeFormat('ms-MY',{month:'long',year:'numeric'}).format(view);
+ if(mode==='month'){
+  const grid=$('cal');grid.replaceChildren(...['Isn','Sel','Rab','Kha','Jum','Sab','Ahd'].map(x=>make('strong',x)));
+  for(let i=0;i<(view.getDay()+6)%7;i++)grid.append(make('span'));
+  const days=new Date(view.getFullYear(),view.getMonth()+1,0).getDate();
+  for(let i=1;i<=days;i++){const day=ym+'-'+String(i).padStart(2,'0'),b=make('button',i,events.some(e=>e.date===day)?'event':'');b.setAttribute('aria-label',format(day,{day:'numeric',month:'long'})+(b.className?' ada shoot':''));b.setAttribute('aria-pressed',String(selected===day));b.onclick=()=>{selected=selected===day?'':day;render();};grid.append(b);}
+  shown=events.filter(e=>selected?e.date===selected:e.date.startsWith(ym)).sort(sortE);$('listTitle').textContent=selected?format(selected,{day:'numeric',month:'long'}):'Shoot bulan ini';
+ }else if(mode==='report'){shown=events.filter(e=>e.date.startsWith(ym)).sort(sortE);report(ym,shown);$('listTitle').textContent='Senarai booking bulan ini';}
+ else $('listTitle').textContent='Shoot seterusnya';
+ $('list').replaceChildren(...(shown.length?shown.map(card):[make('p','Tiada shoot untuk paparan ini.','muted')]));
+}
+const setMode=m=>()=>{mode=m;selected='';render();};
+$('upcoming').onclick=setMode('upcoming');$('month').onclick=setMode('month');$('report').onclick=setMode('report');
+const change=n=>{view.setMonth(view.getMonth()+n);selected='';render();};$('prev').onclick=()=>change(-1);$('next').onclick=()=>change(1);
+function updCalc(){const f=$('edit').elements,c=calc({price:f.price.value,discount:f.discount.value,deposit:f.deposit.value,full:f.full.value}),k=$('calc');k.replaceChildren();
+ for(const [l,v] of [['Harga − diskaun = Total',c.total],['Diterima (deposit + penuh)',c.paid],['Baki belum bayar',c.due]]){const r=make('div',l);r.append(make('b',rm(v)));k.append(r);}
+ const bad=num(f.discount.value)>num(f.price.value)?'Diskaun tak boleh lebih dari harga pakej.':c.paid>c.total+0.005?'Jumlah bayaran melebihi total.':'';$('err').textContent=bad;$('err').hidden=!bad;return !bad;}
+$('edit').addEventListener('input',updCalc);
+function openEntry(e){const f=$('edit');f.reset();const el=f.elements;$('entryTitle').textContent=e?'Edit shoot':'Tambah shoot';
+ if(e){for(const k of ['id','name','event','date','time','venue','address','pin','price','discount','deposit','depositDate','full','fullDate'])el[k].value=e[k]??'';}
+ else el.date.value=selected||iso(new Date());
+ updCalc();$('entry').showModal();}
+$('new').onclick=()=>openEntry();$('cancel').onclick=()=>$('entry').close();
+$('edit').onsubmit=ev=>{ev.preventDefault();if(!updCalc())return;const d=Object.fromEntries([...new FormData(ev.target)].map(([k,v])=>[k,v.trim()]));if(!d.name||!d.event||!d.venue||!d.address)return;
+ for(const k of ['price','discount','deposit','full'])d[k]=num(d[k]);
+ if(d.deposit>0&&!d.depositDate)d.depositDate=iso(new Date());if(d.full>0&&!d.fullDate)d.fullDate=iso(new Date());
+ if(d.id){const i=events.findIndex(x=>x.id===d.id);if(i>=0)events[i]=d;else events.push(d);}else{d.id=Date.now().toString(36)+Math.random().toString(36).slice(2,6);events.push(d);}
+ save();view=from(d.date);view.setDate(1);selected='';if(mode==='upcoming')mode='month';$('entry').close();render();};
+$('csv').onclick=()=>{const cols=['date','time','name','event','venue','address','price','discount','deposit','depositDate','full','fullDate'],q=v=>'"'+String(v??'').replace(/"/g,'""')+'"';
+ const rows=[cols.concat(['total','baki','status']).join(',')].concat([...events].sort(sortE).map(e=>{const c=calc(e);return cols.map(k=>q(e[k])).concat([c.total,c.due,q(c.status)]).join(',');}));
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff'+rows.join('\n')],{type:'text/csv'}));a.download='artz-shoots.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);};
+render();
+</script></body></html>
