@@ -94,7 +94,7 @@ function detail(e){const c=calc(e),d=$('fields');d.replaceChildren();
  $('detail').showModal();}
 function card(e){const c=calc(e),a=make('button',undefined,'row');a.type='button';a.onclick=()=>detail(e);
  const day=make('div',undefined,'day');day.append(make('b',from(e.date).getDate()),make('span',format(e.date,{month:'short'})));
- const mid=make('div',undefined,'mid'),when=format(e.date,{weekday:'long',day:'numeric',month:'short',year:'numeric'})+(e.time?' · '+range(e):'');mid.append(make('h3',e.event+' · '+e.name),make('p',when,'when'));if(e.venue)mid.append(make('p',e.venue,'where'));
+ const mid=make('div',undefined,'mid'),when=format(e.date,{weekday:'long',day:'numeric',month:'short',year:'numeric'})+(e.time?' · '+hm(e.time):'');mid.append(make('h3',e.event+' · '+e.name),make('p',when,'when'));if(e.venue)mid.append(make('p',e.venue,'where'));
  const open=c.due>0.005&&c.total>0,foot=make('div',undefined,'foot');foot.append(pill(c),make('small',open?t('balance')+' '+rm(c.due):rm(c.total),open?'due':'paid'));
  a.append(day,mid,foot);
  const w=make('div',undefined,'item'),m=make('a',undefined,'pin');m.href=maps(e);m.target='_blank';m.rel='noopener noreferrer';m.setAttribute('aria-label',t('mapAria',{x:e.venue}));m.append(make('span','📍'),make('small',t('map')));w.append(a,m);return w;}
